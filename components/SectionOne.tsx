@@ -30,48 +30,48 @@ const SectionOne = () => {
           </Link>
         </div>
         <div className="w-full mx-auto">
-          <div className="grid grid-cols-2 gap-6 mt-6 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-2 mt-6 lg:grid-cols-4">
             <div className="w-full ">
               <div className="w-full h-full rounded-sm">
                 <Image
-                  src="/images/ae_2.png"
+                  src="/images/yellow.webp"
                   alt="image"
-                  width={1000}
-                  height={100}
-                  className="object-cover w-full rounded-md shadow-lg aspect-square"
+                  width={1440}
+                  height={2160}
+                  className="object-cover w-full rounded-md shadow-lg "
                 />
               </div>
             </div>
             <div className="w-full ">
               <div className="w-full h-full rounded-sm">
                 <Image
-                  src="/images/ae_3.png"
+                  src="/images/multi.webp"
                   alt="image"
-                  width={1920}
-                  height={1280}
-                  className="object-cover w-full rounded-md shadow-lg aspect-square"
+                  width={1440}
+                  height={2160}
+                  className="object-cover w-full rounded-md shadow-lg "
                 />
               </div>
             </div>
             <div className="w-full ">
               <div className="w-full h-full rounded-sm">
                 <Image
-                  src="/images/ae_4.png"
+                  src="/images/blue-wool.webp"
                   alt="image"
-                  width={1920}
-                  height={1280}
-                  className="object-cover w-full rounded-md shadow-lg aspect-square"
+                  width={1440}
+                  height={2160}
+                  className="object-cover w-full rounded-md shadow-lg "
                 />
               </div>
             </div>
             <div className="w-full ">
               <div className="w-full h-full rounded-sm">
                 <Image
-                  src="/images/ae_5.png"
+                  src="/images/basket.webp"
                   alt="image"
-                  width={1920}
-                  height={1280}
-                  className="object-cover w-full rounded-md shadow-lg aspect-square"
+                  width={1440}
+                  height={2160}
+                  className="object-cover w-full rounded-md shadow-lg "
                 />
               </div>
             </div>

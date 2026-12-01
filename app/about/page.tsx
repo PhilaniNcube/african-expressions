@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'About Us | African Expressions',
@@ -38,18 +39,22 @@ export default function About() {
 
         <div className="w-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/images/sheep.jpg"
+          <Image
+            src="/images/horizon.webp"
             alt="goats"
+            width={1440}
+            height={800}
             className="w-full max-h-[400px] object-cover apsect-video rounded-sm shadow-lg"
           />
         </div>
 
         <div className="w-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/images/fibre.jpg"
+          <Image
+            src="/images/berlin-combing-process.webp"
             alt="fibre"
+            width={1440}
+            height={800}
             className="w-full max-h-[400px] object-cover apsect-video rounded-sm shadow-lg"
           />
         </div>

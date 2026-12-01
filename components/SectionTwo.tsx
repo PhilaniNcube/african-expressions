@@ -31,7 +31,7 @@ const SectionTwo = () => {
 
         <div className="w-full">
           <Image
-            src="/images/sheep_image.jpg"
+            src="/images/samil-farm-1.webp"
             alt="sheep"
             width={6370}
             height={4247}
@@ -41,7 +41,7 @@ const SectionTwo = () => {
 
         <div className="w-full">
           <Image
-            src="/images/fibre.jpg"
+            src="/images/berlin-shoot.webp"
             alt="Sheep"
             width={6037}
             height={3307}
