@@ -104,67 +104,72 @@ const Navbar = () => {
           <ul className="flex items-center uppercase text-xs space-x-3 font-medium">
             <Link href="/" passHref>
               <li
-                className={`cursor-pointer hover:text-accent transition-all duration-300 ${
-                  pathname === "/"
+                className={`cursor-pointer hover:text-accent transition-all duration-300 ${pathname === "/"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
               >
                 Home
               </li>
             </Link>
 
-            <Link href="/yarns" passHref>
+            <Link href="/about" passHref>
               <li
-                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${
-                  pathname === "/yarns"
+                className={`cursor-pointer hover:text-accent transition-all duration-300 ${pathname === "/about"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
+              >
+                About
+              </li>
+            </Link>
+
+            <Link href="/yarns" passHref>
+              <li
+                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${pathname === "/yarns"
+                    ? "text-accent font-futuraBold"
+                    : "text-deep"
+                  }`}
               >
                 Yarn
               </li>
             </Link>
             <Link href="/patterns" passHref>
               <li
-                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${
-                  pathname === "/patterns"
+                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${pathname === "/patterns"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
               >
                 Patterns
               </li>
             </Link>
             <Link href="/express" passHref>
               <li
-                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${
-                  pathname === "/express"
+                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${pathname === "/express"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
               >
                 Express Yourself
               </li>
             </Link>
             <Link href="/online_agents" passHref>
               <li
-                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${
-                  pathname === "/online_agents"
+                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${pathname === "/online_agents"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
               >
                 Online Stockists
               </li>
             </Link>
             <Link href="/stores" passHref>
               <li
-                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${
-                  pathname === "/stores"
+                className={`cursor-pointer  hover:text-accent transition-all duration-300 ${pathname === "/stores"
                     ? "text-accent font-futuraBold"
                     : "text-deep"
-                }`}
+                  }`}
               >
                 Stores
               </li>
@@ -258,8 +263,7 @@ const Navbar = () => {
                     as={Link}
                     href={link.href}
                     className={({ focus }) =>
-                      `${
-                        focus ? "bg-yellow-600 text-white" : "text-slate-800"
+                      `${focus ? "bg-yellow-600 text-white" : "text-slate-800"
                       } group flex w-full items-center rounded-md px-2 py-2 text-sm`
                     }
                   >
